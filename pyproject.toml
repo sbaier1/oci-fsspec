@@ -1,0 +1,22 @@
+[project]
+name = "oci-fsspec"
+version = "0.1.0"
+description = ""
+authors = [{ name = "Simon Baier" }]
+readme = "README.md"
+requires-python = ">=3.11"
+
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fsspec = "^2025.3.0"
+oras = "^0.2.25"      # Update to the latest version
+
+[tool.poetry.dev-dependencies]
+pytest = "^8.0.0"
+black = "^24.2.0"
+isort = "^5.13.2"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
